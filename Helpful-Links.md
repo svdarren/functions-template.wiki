@@ -9,3 +9,8 @@ Welcome to the functions-template wiki!
 * [No need for globals — using npm dependencies in npm scripts](https://firstdoit.com/no-need-for-globals-using-npm-dependencies-in-npm-scripts-3dfb478908) - This Medium article does a good job explaining what is a devDependancy and what is not.  Also shows how to make simple command line commands for common tasks.
 
 # Netlify
+## Setup
+Snippet Injection is for adding a section of code to all served files.  This is for analytics, tracking, etc.
+* [Snippets help doc](https://docs.netlify.com/site-deploys/post-processing/snippet-injection/)
+## Functions
+* [Building Serverless CRUD apps with Netlify Functions & FaunaDB](https://www.netlify.com/blog/2018/07/09/building-serverless-crud-apps-with-netlify-functions-faunadb/) - Good example on initial Lambda function setup.
