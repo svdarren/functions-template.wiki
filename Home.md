@@ -14,6 +14,7 @@ Actions provide workflow automation within GitHub.  Actions does not currently e
 
 * [Gitpodifying — The Ultimate Guide](https://www.gitpod.io/blog/gitpodify/) - good startup guide on how to setup the GitPod environment in .gitpod.yml.
 * [GitPod Docs](https://www.gitpod.io/docs/) - official documentation
+* [Awesome Online IDE](https://ide.ceriously.com/) - List of Cloud based IDEs, like GitPod.
 
 
 # ![NPM - Node Package Manager](https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Npm-logo.svg/200px-Npm-logo.svg.png)
