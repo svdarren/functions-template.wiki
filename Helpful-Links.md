@@ -2,8 +2,11 @@ Welcome to the functions-template wiki!
 
 # ![GitHub](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/200px-Octicons-mark-github.svg.png)
 GitHub is a cloud repository based on Git and coding platform.
+### GitHub repo
 ### GitHub Pages
+Pages is a web hosting option based on Jeykll.  It can be as simple as a README.md.  This is an alternative to hosting with Netlify.
 ### GitHub Actions
+Actions provide workflow automation within GitHub.  Actions does not currently expose and HTTP address, so not a good option to trigger from a Webhook.
 
 # ![GitPod](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Gitpod-ddd.svg/200px-Gitpod-ddd.svg.png)
 
