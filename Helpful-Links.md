@@ -6,8 +6,9 @@ Welcome to the functions-template wiki!
 * [Gitpodifying — The Ultimate Guide](https://www.gitpod.io/blog/gitpodify/) - good startup guide on how to setup the GitPod environment in .gitpod.yml.
 * [GitPod Docs](https://www.gitpod.io/docs/) - official documentation
 
-# NPM
+# NPM Node Package Manager
 * [No need for globals — using npm dependencies in npm scripts](https://firstdoit.com/no-need-for-globals-using-npm-dependencies-in-npm-scripts-3dfb478908) - This Medium article does a good job explaining what is a devDependancy and what is not.  Also shows how to make simple command line commands for common tasks.
+* [Learning npm the Node Package Manager](https://www.linkedin.com/learning/learning-npm-the-node-package-manager-3) - LinkedIn Learning course (PAID)
 
 # Netlify
 ### Setup
