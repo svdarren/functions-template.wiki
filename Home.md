@@ -13,6 +13,7 @@ Actions provide workflow automation within GitHub.  Actions does not currently e
 # ![GitPod](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Gitpod-ddd.svg/200px-Gitpod-ddd.svg.png)
 
 * [Gitpodifying — The Ultimate Guide](https://www.gitpod.io/blog/gitpodify/) - good startup guide on how to setup the GitPod environment in .gitpod.yml.
+* [What should go in the yml vs dockerfile?](https://spectrum.chat/gitpod/general/how-to-save-loadtime-with-npm-installs-overlap-between-gitpod-yml-and-dockerfile~c2d31366-b6c4-4f9b-9181-eabe5288b6cf?m=MTU3MzcxNDczOTEyNA==) - Comments from GitPod team in this thread.
 * [GitPod Docs](https://www.gitpod.io/docs/) - official documentation
 * [Awesome Online IDE](https://ide.ceriously.com/) - List of Cloud based IDEs, like GitPod.
 
