@@ -1,1 +1,37 @@
 Welcome to the functions-template wiki!
+
+# ![GitHub](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/200px-Octicons-mark-github.svg.png) ![GitHub](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/GitHub_logo_2013.svg/200px-GitHub_logo_2013.svg.png)
+
+GitHub is a cloud repository based on Git and coding platform.
+
+### GitHub repo
+### GitHub Pages
+Pages is a web hosting option based on Jeykll.  It can be as simple as a README.md.  This is an alternative to hosting with Netlify.
+### GitHub Actions
+Actions provide workflow automation within GitHub.  Actions does not currently expose and HTTP address, so not a good option to trigger from a Webhook.
+
+# ![GitPod](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Gitpod-ddd.svg/200px-Gitpod-ddd.svg.png)
+
+* [Gitpodifying — The Ultimate Guide](https://www.gitpod.io/blog/gitpodify/) - good startup guide on how to setup the GitPod environment in .gitpod.yml.
+* [GitPod Docs](https://www.gitpod.io/docs/) - official documentation
+
+
+# ![NPM - Node Package Manager](https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Npm-logo.svg/200px-Npm-logo.svg.png)
+
+* [No need for globals — using npm dependencies in npm scripts](https://firstdoit.com/no-need-for-globals-using-npm-dependencies-in-npm-scripts-3dfb478908) - This Medium article does a good job explaining what is a devDependancy and what is not.  Also shows how to make simple command line commands for common tasks.
+* [Learning npm the Node Package Manager](https://www.linkedin.com/learning/learning-npm-the-node-package-manager-3):heavy_dollar_sign: - LinkedIn Learning course
+
+
+# ![Netlify](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Netlify_logo.svg/200px-Netlify_logo.svg.png)
+### Setup
+* [Snippets help doc](https://docs.netlify.com/site-deploys/post-processing/snippet-injection/) - Snippet Injection is for adding a section of code to all served files.  This is for analytics, tracking, etc.
+### Functions
+* [Building Serverless CRUD apps with Netlify Functions & FaunaDB](https://www.netlify.com/blog/2018/07/09/building-serverless-crud-apps-with-netlify-functions-faunadb/) - Good example on initial Lambda function setup.
+### Tools
+* [Netlify CLI Command List](https://cli.netlify.com/) - instructions for the CLI tools.
+
+
+# REST & Webhooks
+### Tools
+* [Webhook.site](https://webhook.site/) - Helper site for Webhook callbacks
+* [API Tester](https://www.apitester.com/) - Helper site for testing HTTP calls
