@@ -1,8 +1,8 @@
 Welcome to the functions-template wiki!
 
-# GitHub
+# ![GitHub](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/200px-Octicons-mark-github.svg.png)
 
-# GitPod
+# ![GitPod](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Gitpod-ddd.svg/200px-Gitpod-ddd.svg.png)
 * [Gitpodifying — The Ultimate Guide](https://www.gitpod.io/blog/gitpodify/) - good startup guide on how to setup the GitPod environment in .gitpod.yml.
 * [GitPod Docs](https://www.gitpod.io/docs/) - official documentation
 
