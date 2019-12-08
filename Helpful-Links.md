@@ -14,3 +14,5 @@ Snippet Injection is for adding a section of code to all served files.  This is 
 * [Snippets help doc](https://docs.netlify.com/site-deploys/post-processing/snippet-injection/)
 ## Functions
 * [Building Serverless CRUD apps with Netlify Functions & FaunaDB](https://www.netlify.com/blog/2018/07/09/building-serverless-crud-apps-with-netlify-functions-faunadb/) - Good example on initial Lambda function setup.
+## Tools
+* [Netlify CLI Command List](https://cli.netlify.com/) - instructions for the CLI tools.
