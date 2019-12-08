@@ -1,6 +1,7 @@
 Welcome to the functions-template wiki!
 
 # ![GitHub](https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Octicons-mark-github.svg/200px-Octicons-mark-github.svg.png)
+![GitHub](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/GitHub_logo_2013.svg/200px-GitHub_logo_2013.svg.png)
 GitHub is a cloud repository based on Git and coding platform.
 ### GitHub repo
 ### GitHub Pages
