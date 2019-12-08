@@ -37,3 +37,5 @@ Actions provide workflow automation within GitHub.  Actions does not currently e
 ### Tools
 * [Webhook.site](https://webhook.site/) - Helper site for Webhook callbacks
 * [API Tester](https://www.apitester.com/) - Helper site for testing HTTP calls
+### APIs
+* [GitHub Webhooks](https://developer.github.com/webhooks/) - Get trigger events from GitHub to other apps.
