@@ -33,10 +33,11 @@ Actions provide workflow automation within GitHub.  Actions does not currently e
 * [Netlify CLI Command List](https://cli.netlify.com/) - instructions for the CLI tools.
 
 
-# REST & Webhooks
+# REST APIs, Webhooks, and Workflow Automation
 ### Tools
 * [Webhook.site](https://webhook.site/) - Helper site for Webhook callbacks
 * [API Tester](https://www.apitester.com/) - Helper site for testing HTTP calls
+* [Zapier](https://zapier.com/) - A GUI-driven service for building simple workflows.  Can create automations without code, but without any middleware code options.
 ### APIs
 * [GitHub Webhooks](https://developer.github.com/webhooks/) - Get trigger events from GitHub to other apps.
 * [Eventbrite Webhooks](https://www.eventbrite.com/platform/docs/webhooks) - Events from Eventbrite ticking service.
