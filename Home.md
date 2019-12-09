@@ -36,6 +36,7 @@ Actions provide workflow automation within GitHub.  Actions does not currently e
 
 * [No need for globals — using npm dependencies in npm scripts](https://firstdoit.com/no-need-for-globals-using-npm-dependencies-in-npm-scripts-3dfb478908) - This Medium article does a good job explaining what is a devDependancy and what is not.  Also shows how to make simple command line commands for common tasks.
 * [Learning npm the Node Package Manager](https://www.linkedin.com/learning/learning-npm-the-node-package-manager-3):heavy_dollar_sign: - LinkedIn Learning course
+* [NPM Standard Script Names](https://github.com/voorhoede/npm-style-guide#use-standard-script-names) - common names for NPM script sections
 
 
 # ![Netlify](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Netlify_logo.svg/200px-Netlify_logo.svg.png)
