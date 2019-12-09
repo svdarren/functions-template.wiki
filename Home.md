@@ -2,7 +2,7 @@
 This template is a personal reuse starting point for Lambda functions.  This is general, but assumes the function will be used as part of a JAMstack project or environment.
 
 * [JAMstack WTF](https://jamstack.wtf) Starting explanation of JAMstack.
-* [The JAMstack: It’s Pretty Sweet](https://medium.com/memory-leak/the-jamstack-its-pretty-sweet-e0834e4e6bb7} - good article describing the progression to JAMstack and it's ecosystem.
+* [The JAMstack: It’s Pretty Sweet](https://medium.com/memory-leak/the-jamstack-its-pretty-sweet-e0834e4e6bb7) - good article describing the progression to JAMstack and it's ecosystem.
 ![JAMstack](https://assortment.io/uploads/assortment-moves-to-jamstack/jamstack-definitions.png)
 
 # Toolchain Summary
@@ -20,9 +20,10 @@ GitHub is a cloud repository based on Git and coding platform.
 
 ### GitHub repo
 ### GitHub Pages
-[GitHub Pages](https://pages.github.com/) - Pages is a web hosting option based on Jeykll.  It can be as simple as a README.md.  This is an alternative to hosting with Netlify.
+* [GitHub Pages](https://pages.github.com/) - Pages is a web hosting option based on Jeykll.  It can be as simple as a README.md.  This is an alternative to hosting with Netlify.
 ### GitHub Actions
 Actions provide workflow automation within GitHub.  Actions does not currently expose and HTTP address, so not a good option to trigger from a Webhook.
+* [GitHub Actions now supports CI/CD](https://github.blog/2019-08-08-github-actions-now-supports-ci-cd/) - blog post announcing CI support for Actions.
 
 # ![GitPod](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Gitpod-ddd.svg/200px-Gitpod-ddd.svg.png)
 
